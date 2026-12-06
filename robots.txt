@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maika1476.github.io/ph-ai-tutor/sitemap.xml
