@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>AI Tutor Philippines | Board Exam &amp; LET Reviewer — Early Access</title>
-<meta name="description" content="AI tutor and board exam reviewer for the Philippines: nursing, LET, criminology, civil service, review centers and homeschool families. Reserve a free 7-day trial.">
+<meta name="description" content="AI tutor and board exam reviewer for the Philippines: nursing, LET, criminology, civil service, review centers and homeschool families. Reserve a free 7-day trial — invite a friend and you both get 7 days free.">
 <meta name="keywords" content="AI tutor Philippines, board exam reviewer, LET reviewer, nursing board exam reviewer, criminology board exam reviewer, civil service exam reviewer, review center software, homeschool Philippines, AI learning system">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="geo.region" content="PH">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Your Own AI Learning System">
 <meta property="og:locale" content="en_PH">
 <meta property="og:title" content="AI Tutor Philippines for Board Exams, LET &amp; Review Centers">
-<meta property="og:description" content="One AI learning system for exam candidates, review centers, teachers, and homeschool families. Runs on your device, with your own AI account. Reserve a free 7-day trial — no payment today.">
+<meta property="og:description" content="One AI learning system for exam candidates, review centers, teachers, and homeschool families. Runs on your device, with your own AI account. Reserve a free 7-day trial — no payment today. Invite a friend and you both get 7 days free.">
 <meta property="og:image" content="https://maika1476.github.io/ph-ai-tutor/assets/og-cover.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="A laptop showing a learning dashboard beside books and a graduation cap">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Tutor Philippines for Board Exams, LET &amp; Review Centers">
-<meta name="twitter:description" content="One AI learning system for exam candidates, review centers, teachers, and homeschool families. Reserve a free 7-day trial — no payment today.">
+<meta name="twitter:description" content="One AI learning system for exam candidates, review centers, teachers, and homeschool families. Reserve a free 7-day trial — no payment today. Invite a friend and you both get 7 days free.">
 <meta name="twitter:image" content="https://maika1476.github.io/ph-ai-tutor/assets/og-cover.jpg">
 <meta name="twitter:image:alt" content="A laptop showing a learning dashboard beside books and a graduation cap">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%232997ff' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
@@ -58,7 +58,7 @@
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "Free 7-day trial for the first batch at launch; reservation only, no payment collected today.",
+        "description": "Free 7-day trial for the first batch at launch; reservation only, no payment collected today. Invite a friend with your referral code and you both get a free 7-day trial once your friend registers, activates, starts using the product, and completes their profile; a waitlist reservation alone does not unlock trial days. Each activated referral earns another 7 days.",
         "availability": "https://schema.org/PreOrder",
         "areaServed": "PH"
       }
@@ -70,6 +70,11 @@
           "@type": "Question",
           "name": "Is it available now? What does reserving cost?",
           "acceptedAnswer": {"@type": "Answer", "text": "Right now it's reservation-only for the closed beta, with launch expected within 1 month. Reserving costs nothing — no payment is collected on this page. The first batch of beta users gets a free 7-day trial at launch, and we'll notify you by email when it opens."}
+        },
+        {
+          "@type": "Question",
+          "name": "How does the invite-a-friend trial work?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Reserve your spot and we email you a personal referral code. Share it with a friend: your trial days unlock when your friend signs up at launch, activates, starts using the product, and completes their profile and binding information — then you both get a free 7-day trial. A waitlist reservation alone does not count. When your friend shares with their friend, the same rule applies and they both get 7 days too. Each activated referral earns another 7 trial days, so they can stack. Real users, real rewards."}
         },
         {
           "@type": "Question",
@@ -427,6 +432,41 @@
   .pills .pill{background:rgba(255,255,255,.55)}
   .chip[aria-pressed="true"]{background:rgba(29,29,31,.9)}
   .pills input:checked + .pill{background:rgba(29,29,31,.9)}
+
+  /* referral */
+  #referral{background:
+    radial-gradient(52rem 32rem at 92% 0%, rgba(41,151,255,.18), rgba(41,151,255,0) 62%),
+    radial-gradient(46rem 30rem at 4% 100%, rgba(190,214,242,.5), rgba(190,214,242,0) 64%),
+    linear-gradient(180deg,#eef3f9,#fbfbfd)}
+  .referral-card{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.82);
+    -webkit-backdrop-filter:saturate(180%) blur(26px);backdrop-filter:saturate(180%) blur(26px);
+    box-shadow:0 30px 80px rgba(31,64,104,.14),inset 0 1px 0 rgba(255,255,255,.92);
+    border-radius:28px;padding:clamp(32px,5vw,64px)}
+  .chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 18px;margin:8px auto 44px;text-align:center}
+  .person{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:104px}
+  .person .avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 12px 28px rgba(31,64,104,.12);
+    font-size:15px;font-weight:600;color:var(--blue)}
+  .person strong{font-size:16px;letter-spacing:-.01em}
+  .person span{font-size:13.5px;color:var(--ink-2);line-height:1.35}
+  .chain-arrow{color:var(--ink-3);font-size:24px;font-weight:300;padding-bottom:52px}
+  .referral-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .referral-step{background:rgba(255,255,255,.52);border:1px solid rgba(255,255,255,.8);border-radius:22px;
+    padding:30px 28px 34px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 16px 42px rgba(31,64,104,.07)}
+  .referral-step .n{font-size:15px;font-weight:600;color:var(--blue);margin-bottom:28px}
+  .referral-step h3{font-size:22px;line-height:1.15;margin-bottom:10px}
+  .referral-step p{font-size:16px;line-height:1.52;color:var(--ink-2)}
+  .referral-note{max-width:760px;margin:36px auto 0;text-align:center;font-size:16.5px;line-height:1.55;color:var(--ink-2)}
+  .referral-note b{color:var(--ink);font-weight:600}
+  .referral-cta{text-align:center;margin-top:28px}
+  @media (max-width:820px){ .referral-steps{grid-template-columns:1fr} }
+  @media (max-width:560px){
+    .chain{gap:10px 8px}
+    .person{min-width:82px}
+    .person .avatar{width:60px;height:60px;font-size:13px}
+    .chain-arrow{font-size:20px;padding-bottom:48px}
+  }
 </style>
 </head>
 <body>
@@ -439,6 +479,7 @@
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
       <a href="#own">Why own it</a>
+      <a href="#referral">Invite friends</a>
       <a href="#join" class="nav-cta">Reserve a spot</a>
     </nav>
   </div>
@@ -456,7 +497,7 @@
         <a class="btn" href="#join">Start your free 7-day trial</a>
         <a class="link-more" href="#how">See how it works</a>
       </div>
-      <p class="fineprint">First users get a <b>free 7-day trial at launch</b>, expected within 1 month. <b>No payment today.</b></p>
+      <p class="fineprint">First users get a <b>free 7-day trial at launch</b>, expected within 1 month. <b>No payment today.</b><br>Invite a friend — <b>you both get 7 days free.</b> <a href="#referral">How it works</a></p>
     </div>
 
     <div class="device-stage">
@@ -652,17 +693,49 @@
     </div>
   </section>
 
+  <!-- REFERRAL -->
+  <section id="referral">
+    <div class="wrap-wide">
+      <div class="sec-head">
+        <p class="eyebrow">Invite a friend</p>
+        <h2>Share it. You both<br>get 7 days free.</h2>
+        <p class="subhead">Invite a friend and you <b>both</b> get a free 7-day trial. <span class="gray">And when your friend shares with their friend, they both get 7 days too.</span></p>
+      </div>
+
+      <div class="referral-card">
+        <div class="chain" aria-label="You invite a friend, your friend invites their friend, and each pair both get a free 7-day trial">
+          <div class="person"><div class="avatar">7 days</div><strong>You</strong><span>Reserve &amp; share<br>your code</span></div>
+          <div class="chain-arrow" aria-hidden="true">→</div>
+          <div class="person"><div class="avatar">7 days</div><strong>Your friend</strong><span>Signs up &amp; activates<br>with your code</span></div>
+          <div class="chain-arrow" aria-hidden="true">→</div>
+          <div class="person"><div class="avatar">7 days</div><strong>Their friend</strong><span>Signs up &amp; activates<br>with their code</span></div>
+        </div>
+
+        <div class="referral-steps">
+          <div class="referral-step"><p class="n">01</p><h3>Reserve your spot</h3><p>Fill in the form below. No payment today — we email you a personal referral code after you reserve.</p></div>
+          <div class="referral-step"><p class="n">02</p><h3>Share your code</h3><p>Send your code to a friend who is reviewing for an exam, teaching, or homeschooling.</p></div>
+          <div class="referral-step"><p class="n">03</p><h3>You both get 7 days</h3><p>Your trial days unlock when your friend signs up at launch, activates, starts using the product, and completes their profile — then you both get a free 7-day trial.</p></div>
+        </div>
+
+        <p class="referral-note"><b>The more friends activate with your code, the more trial days you earn.</b> Each activated referral adds another free 7-day trial, so your days can stack. Your friend can then invite their own friends the same way — every pair both get 7 days.</p>
+        <p class="referral-note" style="margin-top:18px"><b>Real users, real rewards.</b> Trial days unlock only after your friend registers an account at launch, activates and starts using the product, and completes their profile/binding information. A waitlist reservation alone does not count.</p>
+        <div class="referral-cta"><a class="btn" href="#join">Reserve &amp; get my referral code</a></div>
+      </div>
+    </div>
+  </section>
+
   <!-- FORM -->
   <section id="join">
     <div class="wrap-wide form-grid">
       <div class="form-intro">
         <p class="eyebrow">Closed beta reservation</p>
         <h2>Reserve your beta spot.</h2>
-        <p class="subhead">The first batch gets a <b>free 7-day trial</b> at launch, expected <b>within 1 month</b>. Reservation only — <b>no payment is collected today.</b> Tell us what you need, and we'll email you when the beta opens.</p>
+        <p class="subhead">The first batch gets a <b>free 7-day trial</b> at launch, expected <b>within 1 month</b>. Reservation only — <b>no payment is collected today.</b> Tell us what you need, and we'll email you when the beta opens — along with your personal referral code, so you and a friend can both get 7 days free.</p>
         <ul class="next-steps">
           <li><span class="num">1</span><span><b>You reserve below.</b> No payment today, no account — it goes straight to our inbox.</span></li>
           <li><span class="num">2</span><span><b>We finish the first version.</b> Launch is expected within 1 month, shaped by what you ask for.</span></li>
           <li><span class="num">3</span><span><b>We email you at launch.</b> Your free 7-day trial will be waiting — check the inbox you leave below.</span></li>
+          <li><span class="num">+</span><span><b>Invite a friend, both get 7 days.</b> We email your referral code after you reserve. Your days unlock when your friend signs up, activates, and completes their profile — a reservation alone does not count. Each activated friend earns you another 7 trial days.</span></li>
         </ul>
       </div>
 
@@ -754,6 +827,11 @@
         </div>
 
         <div class="field">
+          <label for="f-referral">Referral code <span class="hint">(optional — if a friend invited you, so you both get 7 days free)</span></label>
+          <input type="text" id="f-referral" name="referral_code" autocomplete="off" placeholder="e.g. MARIA-7DAYS">
+        </div>
+
+        <div class="field">
           <label for="f-more">Anything else we should know? <span class="hint">(optional)</span></label>
           <textarea id="f-more" name="more" style="min-height:80px" placeholder="Exam date, curriculum, schedules, worries about AI…"></textarea>
         </div>
@@ -773,6 +851,10 @@
       <details>
         <summary>Is it available now? What does reserving cost?</summary>
         <p>Right now it's reservation-only for the closed beta, with launch expected within 1 month. Reserving costs nothing — no payment is collected on this page. The first batch of beta users gets a free 7-day trial at launch, and we'll notify you by email when it opens.</p>
+      </details>
+      <details>
+        <summary>How does the invite-a-friend trial work?</summary>
+        <p>Reserve your spot below and we'll email you a personal referral code. Share it with a friend — your trial days unlock when your friend signs up at launch, activates, starts using the product, and completes their profile/binding information, and then you both get a free 7-day trial. A waitlist reservation alone does not count: real users, real rewards. When your friend shares with their friend, the same rule applies and they both get 7 days too. Each activated referral earns you another 7 trial days, so the more friends activate with your code, the more days you earn. If a friend invited you, enter their code in the form so you both get your 7 days once you activate.</p>
       </details>
       <details>
         <summary>Who is it for, exactly?</summary>
@@ -803,7 +885,7 @@
   <p class="legal">Early-access reservation page for the Philippines. The dashboard shown is an interface preview. This is a learning tool you own — it does not guarantee grades, board-exam, or licensure results.</p>
   <div class="wrap foot">
     <a class="brand" href="#top">Your Own AI Learning System</a>
-    <p>Reserve today. Pay nothing. We'll email you at launch.</p>
+    <p>Reserve today. Pay nothing. Invite a friend — you both get 7 days free.</p>
   </div>
 </footer>
 
@@ -949,6 +1031,7 @@
       biggest_headache: val("f-pain"),
       features_wanted: chosenFeatures() || "(none tapped)",
       fair_price_after_trial: budgetEl ? budgetEl.value : "(not chosen)",
+      referral_code: val("f-referral") || "(none)",
       anything_else: val("f-more") || "(nothing)",
       _subject: "PH AI Tutor beta reservation - new response",
       _template: "table",
@@ -978,7 +1061,7 @@
         chips.forEach(function(c){ c.setAttribute("aria-pressed", "false"); });
         btn.disabled = false;
         btn.textContent = "Reserve my spot — no payment today";
-        showStatus("ok", "Salamat! Your beta spot is reserved — we'll email you when it opens, with your free 7-day trial ready. No payment was taken.");
+        showStatus("ok", "Salamat! Your beta spot is reserved — we'll email you when it opens, with your free 7-day trial ready. We'll also email your personal referral code: share it with a friend and you both get 7 days free once they sign up, activate, and complete their profile. No payment was taken.");
       });
     }).catch(function(){
       clearTimeout(slowTimer);
